@@ -1,0 +1,48 @@
+.wrap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 28px;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 140px;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: #6b7680;
+  position: relative;
+}
+
+.line::before,
+.line::after {
+  content: '';
+  position: absolute;
+  top: -4px;
+  width: 1px;
+  height: 9px;
+  background: #6b7680;
+}
+
+.line::before {
+  left: 0;
+}
+
+.line::after {
+  right: 0;
+}
+
+.value {
+  color: #5d6770;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
